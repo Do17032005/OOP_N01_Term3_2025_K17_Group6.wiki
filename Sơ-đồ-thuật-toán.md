@@ -1,6 +1,6 @@
 Sơ đồ chức năng
 
-![Sơ đồ chức năng](https://online.visual-paradigm.com/share.jsp?id=343037383639342d31)
+![](https://github.com/dth025/taiNguyenAnh/blob/main/t%E1%BA%A3i%20xu%E1%BB%91ng.png)
 
 
 
