@@ -5,5 +5,6 @@ Sơ đồ chức năng
 
 
 Sơ đồ thuật toán
+![](https://github.com/Rumnn/resource/blob/main/activitydiagram.jpg)
 
 
