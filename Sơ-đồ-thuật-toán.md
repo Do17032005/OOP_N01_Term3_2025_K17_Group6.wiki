@@ -13,6 +13,6 @@ Sơ đồ thuật toán:
 
 Lưu đồ thuật toán:
 
-![](https://github.com/Rumnn/resource/blob/main/activitydiagram.jpg)
+![](https://github.com/Rumnn/resource/blob/main/LuuDoThuatToan.jpg)
 
 
